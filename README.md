@@ -1,24 +1,28 @@
-## 💻 Hugo Pereira
+## 💻 Olá 👋🏻, sou Hugo Pereira
 
 <div align="center">
-  <img height="350em" src="./.github/assets/banner.png"  style="border: 2px solid #ffffff; border-radius: 8px;"/>
+  <img height="350em" src="./.github/assets/banner.png"/>
 </div>
 
 ---
 
 ## 🧑🏻‍🦲 Sobre Mim
 
-Olá 👋🏻, sou Hugo Pereira, tenho 34 anos e sou do interior do estado do Rio de Janeiro. Atualmente, estou em transição de carreira para a área de tecnologia.
+Tenho 34 anos, sou do interior do estado do Rio de Janeiro e atualmente estou em transição de carreira para a área de tecnologia, cursando o 5º período de Ciência da Computação.
 
-Sou apaixonado por tecnologia, especialmente pelo desenvolvimento de aplicações. Comecei minha jornada estudando Front-end, aprofundando meus conhecimentos em tecnologias como React, TypeScript e Tailwind CSS.
+Meu objetivo é continuar evoluindo como desenvolvedor, aprofundando meus conhecimentos em Front-end e Back-end para construir uma base sólida e me tornar um profissional Full Stack.
 
-Recentemente, iniciei meus estudos em Back-end com Node.js e, atualmente, estou me aprofundando no framework Express. Como próximo passo, pretendo revisar conceitos de bancos de dados e avançar na integração entre o Back-end e o banco de dados.
-
-Meu objetivo é continuar evoluindo como desenvolvedor, ampliando meus conhecimentos tanto em Front-end quanto em Back-end e, assim, construir uma base sólida para atuar como profissional Full Stack.
-
-* 🌱 Atualmente no 5º período de Ciência da Computação e estudando Back-end com Node.js
+* 💻 Acesse meu [Portfolio](https://hugopereiradev.vercel.app/)
 * 📫 Conecte-se comigo pelo [LinkedIn](https://www.linkedin.com/in/hugopereiradev/)
 * 💬 Fique à vontade para falar comigo sobre tecnologia, desenvolvimento e minha jornada como dev
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+  <img height="180em" src="https://gh-stats-api.vercel.app/api/top-langs/?username=hugopereira-cs&layout=compact&langs_count=7&theme=dracula" />
+</div>
 
 ---
 
