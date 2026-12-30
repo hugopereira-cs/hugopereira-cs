@@ -35,7 +35,7 @@ Em **transição de carreira** para a área de tecnologia e cursando o **5º per
 | Projeto | O que resolve & Diferenciais | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **Customer App** | Aplicação Full Stack para gestão de clientes com **autenticação JWT** e controle de acesso por papéis (**RBAC**). | `React` `TypeScript` `Node.js` `Express` `MongoDB` | [Demo](https://customer-app.hugopereira.dev.br/) · [Front-end](https://github.com/hugopereira-cs/customer-app-ui) · [Back-end](https://github.com/hugopereira-cs/customer-app-api) |
-| **Portfólio Profissional** | Vitrine interativa de projetos com filtro por tecnologia, temas claro/escuro e cobertura de **testes unitários (Vitest) e E2E (Playwright)**. | `Next.js` `TypeScript` `Tailwind CSS` `Vitest` `Playwright` | [Site](https://hugopereira.dev.br/) · [Código](https://github.com/hugopereira-cs/my-portfolio-with-next.js) |
+| **Portfólio Profissional** | Vitrine interativa de projetos com filtro por tecnologia, temas claro/escuro e cobertura de **testes unitários (Vitest) e E2E**. | `Next.js` `TypeScript` `Tailwind CSS` `Vitest` | [Site](https://hugopereira.dev.br/) · [Código](https://github.com/hugopereira-cs/my-portfolio-with-next.js) |
 | **Football API** | API RESTful para gerenciamento de jogadores e consulta de clubes da Champions League, com **CRUD completo**, arquitetura em camadas e configuração de **CORS**. | `Node.js` `TypeScript` `Express` | [Código](https://github.com/hugopereira-cs/football-api) |
 
 > Explore mais projetos — como o [Países da Copa 2026](https://hugopereira-cs.github.io/paises-da-copa/) (com i18n) — no meu [portfólio completo](https://hugopereira.dev.br/).
@@ -62,7 +62,7 @@ Em **transição de carreira** para a área de tecnologia e cursando o **5º per
 
 **Qualidade, Ferramentas & Base Acadêmica**  
 ![Vitest](https://img.shields.io/badge/Vitest-161B22?style=flat-square&logo=vitest&logoColor=6E9F18)
-![Playwright](https://img.shields.io/badge/Playwright-161B22?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzJFQUQzMyI%2BPHBhdGggZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bS0yIDE0LjV2LTlsNiA0LjUtNiA0LjV6Ii8%2BPC9zdmc%2B)
+![Cypress](https://img.shields.io/badge/Cypress-161B22?style=flat-square&logo=cypress&logoColor=69D3A7)
 ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
 ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=FFFFFF)
 ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
