@@ -1,59 +1,83 @@
-## 💻 Olá 👋🏻, sou Hugo Pereira
+<div align="center">
+  <img width="100%" src="./.github/assets/banner.png" alt="Hugo Pereira — Desenvolvedor Full Stack" />
+
+  <br /><br />
+
+  <a href="https://hugopereira.dev.br/">
+    <img src="https://img.shields.io/badge/Portfólio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfólio" />
+  </a>
+  <a href="https://www.linkedin.com/in/hugopereiradev/">
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D" alt="LinkedIn" />
+  </a>
+  <a href="mailto:hugo.pereira.codes@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="E-mail" />
+  </a>
+
+  <br />
+
+  <sub>
+    🟢 <strong>Aberto a oportunidades</strong> · Estágio ou Júnior Full Stack · Remoto, Híbrido ou Presencial
+  </sub>
+</div>
+
+---
+
+### Sobre Mim
+
+Desenvolvedor **Full Stack** construindo aplicações web ponta a ponta com **React, Next.js, TypeScript e Node.js**, com foco em código limpo, APIs REST bem estruturadas, autenticação segura e testes automatizados.
+
+Em **transição de carreira** para a área de tecnologia e cursando o **5º período de Ciência da Computação**, trago maturidade profissional, comunicação clara e foco em resolver problemas reais de negócio. Busco minha oportunidade como **Estagiário ou Desenvolvedor Júnior Full Stack** para contribuir em produtos reais e evoluir junto ao time.
+
+---
+
+### Projetos em Destaque
+
+| Projeto | O que resolve & Diferenciais | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Customer App** | Aplicação Full Stack para gestão de clientes com **autenticação JWT** e controle de acesso por papéis (**RBAC**). | `React` `TypeScript` `Node.js` `Express` `MongoDB` | [Demo](https://customer-app.hugopereira.dev.br/) · [Front-end](https://github.com/hugopereira-cs/customer-app-ui) · [Back-end](https://github.com/hugopereira-cs/customer-app-api) |
+| **Portfólio Profissional** | Vitrine interativa de projetos com filtro por tecnologia, temas claro/escuro e cobertura de **testes unitários (Vitest) e E2E**. | `Next.js` `TypeScript` `Tailwind CSS` `Vitest` | [Site](https://hugopereira.dev.br/) · [Código](https://github.com/hugopereira-cs/my-portfolio-with-next.js) |
+| **Football API** | API RESTful para gerenciamento de jogadores e consulta de clubes da Champions League, com **CRUD completo**, arquitetura em camadas e configuração de **CORS**. | `Node.js` `TypeScript` `Express` | [Código](https://github.com/hugopereira-cs/football-api) |
+
+> Explore mais projetos — como o [Países da Copa 2026](https://hugopereira-cs.github.io/paises-da-copa/) (com i18n) — no meu [portfólio completo](https://hugopereira.dev.br/).
+
+---
+
+### Stack Tecnológica
+
+**Front-end**  
+![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css&logoColor=1572B6)
+
+**Back-end & Bancos de Dados**  
+![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933)
+![Express](https://img.shields.io/badge/Express-161B22?style=flat-square&logo=express&logoColor=FFFFFF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1)
+![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248)
+![Supabase](https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=3ECF8E)
+
+**Qualidade, Ferramentas & Base Acadêmica**  
+![Vitest](https://img.shields.io/badge/Vitest-161B22?style=flat-square&logo=vitest&logoColor=6E9F18)
+![Cypress](https://img.shields.io/badge/Cypress-161B22?style=flat-square&logo=cypress&logoColor=69D3A7)
+![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=FFFFFF)
+![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
+![C](https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=A8B9CC)
+
+---
+
+### Linguagens Mais Usadas
 
 <div align="center">
-  <img height="350em" src="./.github/assets/banner.png"/>
+  <img height="165em" src="https://gh-stats-api.vercel.app/api/top-langs/?username=hugopereira-cs&layout=compact&langs_count=6&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9&border_color=30363d" alt="Linguagens mais usadas por Hugo Pereira no GitHub" />
 </div>
 
 ---
-
-## 🧑🏻‍🦲 Sobre Mim
-
-Tenho 34 anos, sou do interior do estado do Rio de Janeiro e atualmente estou em transição de carreira para a área de tecnologia, cursando o 5º período de Ciência da Computação.
-
-Meu objetivo é continuar evoluindo como desenvolvedor, aprofundando meus conhecimentos em Front-end e Back-end para construir uma base sólida e me tornar um profissional Full Stack.
-
-* 💻 Acesse meu [Portfolio](https://hugopereira.dev.br/)
-* 📫 Conecte-se comigo pelo [LinkedIn](https://www.linkedin.com/in/hugopereiradev/)
-* 💬 Fique à vontade para falar comigo sobre tecnologia, desenvolvimento e minha jornada como dev
-
----
-
-## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="180em" src="https://gh-stats-api.vercel.app/api/top-langs/?username=hugopereira-cs&layout=compact&langs_count=7&theme=dracula" />
-</div>
-
----
-
-## 🛠️ Linguagens e Tecnologias
-
-<div>
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=FFFFFD)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=0d121d)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-</div>
-
----
-
-<div>
-  
-## 🌐 Conecte-se Comigo
-
-
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hugo.pereira.codes@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hugopereiradev/)
-
+  <sub>Vamos conversar sobre tecnologia, projetos ou oportunidades? Me chame no <a href="https://www.linkedin.com/in/hugopereiradev/">LinkedIn</a> ou por <a href="mailto:hugo.pereira.codes@gmail.com">e-mail</a>.</sub>
 </div>
