@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="./.github/assets/banner.png" alt="Hugo Pereira — Desenvolvedor Full Stack" />
+  <img width="100%" src="./.github/assets/banner-dark.png" alt="Hugo Pereira — Desenvolvedor Full Stack" />
 
   <br /><br />
 
